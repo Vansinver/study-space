@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>梵知学习空间</title>
+  <link rel="icon" href="assets/symbol-a.png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f3f9; color: #25263f; font: 16px/1.6 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
+    header { background: white; border-bottom: 1px solid #dedfeb; }
+    header div, main { max-width: 1000px; padding-inline: 24px; margin: auto; }
+    header div { display: flex; align-items: center; gap: 10px; min-height: 66px; }
+    header img { object-fit: contain; }
+    main { padding-block: 44px; }
+    h1 { font-size: clamp(1.8rem, 6vw, 2.7rem); margin: 0; }
+    h2 { margin: 0; font-size: 1.43rem; }
+    p { margin: 0; }
+    .status { margin-top: 4px; color: #62687e; }
+    .courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+    article { display: flex; flex-direction: column; align-items: start; gap: 12px; min-width: 0; padding: 22px; border: 1px solid #dedfeb; background: white; border-radius: 18px; }
+    article p, li { overflow-wrap: anywhere; }
+    .revision { color: #49339a; font-weight: 650; font-size: .92rem; }
+    ul { margin: 0; padding-left: 1.1em; }
+    article a { margin-top: auto; background: #694dc8; color: white; border-radius: 10px; font-weight: 650; padding: 9px 15px; text-decoration: none; }
+    a:hover { background: #583db4; }
+    a:focus-visible { outline: 3px solid #8870ed; outline-offset: 3px; }
+    @media (max-width: 620px) {
+      header div, main { padding-inline: 16px; }
+      main { padding-block: 26px; }
+      .courses { grid-template-columns: 1fr; }
+    }
+  </style>
+<script src="math-progress.js" defer></script></head>
+<body>
+  <header><div>
+    <img src="assets/symbol-a.png" width="38" height="38" alt="">
+    <img src="assets/wordmark-b.png" width="48" height="24" alt="梵知">
+    <strong>学习空间</strong>
+  </div></header>
+  <main>
+    <h1>选择课程</h1>
+    <p class="status">查看两科各自的版本和题库进度</p>
+    <section class="courses" aria-label="课程与进度">
+      <article>
+        <h2>高数</h2>
+        <p class="revision" id="math-version">网页版本以高数页面为准</p>
+        <p id="math-progress" aria-live="polite">打开高数查看试卷</p>
+        <a href="https://vansinver.github.io/calculus-step-entry/" data-math-entry>进入高数</a>
+      </article>
+      <article>
+        <h2>会计学</h2>
+        <p class="revision">独立版 v0.3.2</p>
+        <ul><li>2025—2026 学年第一学期 · A 卷 · 55 题可练 · 完整</li><li>2023—2024 学年第二学期 · A 卷 · 28 题可练 · 持续录入</li></ul>
+        <p>31 张记忆卡</p>
+        <a href="accounting/#cards">进入会计学</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

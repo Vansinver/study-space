@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>梵知会计学·一步一步</title>
+  <link rel="icon" href="assets/symbol-a.png">
+  <link rel="stylesheet" href="style.css?v=0.3">
+  <script src="papers.js?v=0.3.1" defer></script>
+  <script src="questions.js?v=0.3.2-web.1" defer></script>
+  <script src="cards.js?v=0.3.2" defer></script>
+  <script src="practice-keys.js?v=0.3.2" defer></script>
+  <script src="pdf.js?v=0.3.1" defer></script>
+  <script src="select-menu.js?v=0.1.2" defer></script>
+  <script src="app.js?v=0.3.2-web.1" defer></script>
+<link rel="stylesheet" href="../course-switch.css"></head>
+<body><nav class="course-preview-nav" aria-label="课程切换"><a href="../">学习空间</a><div><a href="https://vansinver.github.io/calculus-step-entry/">高数</a><span aria-current="page">会计学</span></div></nav>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#home" aria-label="梵知会计学首页">
+        <img class="symbol" src="assets/symbol-a.png" alt="" width="40" height="40">
+        <img class="wordmark" src="assets/wordmark-b.png" alt="梵知" width="48" height="24">
+        <span>会计学·一步一步</span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#cards" data-nav="cards">背知识点</a>
+        <a href="#practice" data-nav="practice">练业务题</a>
+        <a href="#papers" data-nav="papers">历年试卷</a>
+        <a href="#saved" data-nav="saved">我的记录</a>
+      </nav>
+      <button class="version-button" id="version-button" type="button" title="查看版本记录" aria-haspopup="dialog" aria-controls="version-dialog">版本记录</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <nav class="mobile-nav" aria-label="主导航">
+    <a href="#cards" data-nav="cards">背知识点</a>
+    <a href="#practice" data-nav="practice">练业务题</a>
+    <a href="#papers" data-nav="papers">历年试卷</a>
+    <a href="#saved" data-nav="saved">我的记录</a>
+  </nav>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="version-dialog" aria-labelledby="version-title">
+    <div class="version-head">
+      <h2 id="version-title">版本记录</h2>
+      <form method="dialog"><button autofocus>关闭</button></form>
+    </div>
+    <ol id="version-history" class="version-history"></ol>
+  </dialog>
+  <dialog id="book-dialog" aria-labelledby="book-title">
+    <form method="dialog" class="dialog-head">
+      <h2 id="book-title">教材原页</h2><button>关闭</button>
+    </form>
+    <img alt="">
+  </dialog>
+</body>
+</html>

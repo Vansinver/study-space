@@ -1,0 +1,22 @@
+.course-preview-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px max(14px, calc((100vw - 1064px) / 2));
+  background: #faf8fe;
+  border-bottom: 1px solid #dedfeb;
+  font: 650 .9rem/1.45 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+.course-preview-nav div { display: flex; gap: 3px; }
+.course-preview-nav a, .course-preview-nav span {
+  display: inline-block;
+  padding: 7px 9px;
+  color: #49339a;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: 7px;
+}
+.course-preview-nav [aria-current], .course-preview-nav a:hover { background: #eee9fb; }
+.course-preview-nav a:focus-visible { outline: 2px solid #8870ed; outline-offset: 2px; }

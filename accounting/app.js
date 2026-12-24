@@ -8,6 +8,7 @@ const byId = new Map(questions.map(question => [question.id, question]));
 const byPaper = new Map(papers.map(paper => [paper.id, paper]));
 const storageKey = "fanzhi-accounting-study-v1";
 const releases = [
+  ["v0.4.0", "2026-12-24", "教师模拟卷 A–D 四套入库", "新增会计学模拟卷 A、B、C、D 四套共 226 题，其中客观题 145 道、计算分析与分录题 81 道；官方答案有误处已按题面更正并在解析注明。"],
   ["v0.3.2", "2026-12-01", "第一套原卷补齐", "第一套55题全部可练。第二套新增9道客观题，并补齐第40大题15笔分录。"],
   ["v0.3.1", "2026-12-01", "第二套分录与计算扩充", "支持合计与利润填表、负数金额，补充第二套分录和首套职业道德题。"],
   ["v0.3", "2026-11-30", "开放第二套试卷样题", "支持按卷浏览、同考点跨卷练、按卷筛选业务题及跨卷组卷。"],
@@ -296,7 +297,7 @@ function questionPage(q) {
     + (shownAnswers.has(q.id) ? '<div class="answer">' + answerHTML(q) + '</div>' : "")
     + '<div class="subpart"><label for="study-note"><strong>我想留下的</strong></label><textarea id="study-note" rows="2" maxlength="2500" placeholder="写下错因、做题方法或准备复习的内容">' + e(record.note) + '</textarea></div>'
     + '</section><aside class="side"><section class="panel"><h2>本题速记</h2><ul>' + relatedCards.map(card => '<li><a href="#cards/' + card.id + '">' + e(card.front) + '</a></li>').join("") + '</ul>'
-    + '</section>' + book + '<section class="panel"><h2>收进我的记录</h2><p class="meta">原卷印刷第 ' + q.source.printedPage + ' 页</p>'
+    + '</section>' + book + '<section class="panel"><h2>收进我的记录</h2><p class="meta">' + (q.source.printedPage ? '原卷印刷第 ' + q.source.printedPage + ' 页' : '教师模拟卷 · 电子版') + '</p>'
     + '<div class="actions">' + button(record.favorite ? "已收藏" : "收藏本题", "question-favorite", q.id, "compact", 'aria-pressed="' + record.favorite + '"')
     + (q.tracks.length ? button(state.queue.includes(q.id) ? "已选入卷" : "加入组卷", "queue-toggle", q.id, "compact", 'aria-pressed="' + state.queue.includes(q.id) + '"') : "")
     + '</div></section></aside></div>';

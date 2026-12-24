@@ -7,7 +7,25 @@ window.accountingCards = [
     "note": "「主营业务成本」虽然带“成本”，在本题分类中属于损益类。",
     "questions": [
       "acct-2025-2026-s1-a-q007",
-      "acct-2023-2024-s2-a-q028"
+      "acct-2023-2024-s2-a-q028",
+      "acct-mock-a-q027",
+      "acct-mock-a-q031",
+      "acct-mock-a-q037",
+      "acct-mock-a-q042",
+      "acct-mock-b-q031",
+      "acct-mock-b-q041",
+      "acct-mock-b-q042",
+      "acct-mock-c-q017",
+      "acct-mock-c-q019",
+      "acct-mock-c-q052",
+      "acct-mock-c-q053",
+      "acct-mock-c-q054",
+      "acct-mock-d-q014",
+      "acct-mock-d-q020",
+      "acct-mock-d-q032",
+      "acct-mock-d-q036",
+      "acct-mock-d-q041",
+      "acct-mock-d-q047"
     ]
   },
   {
@@ -23,7 +41,24 @@ window.accountingCards = [
       "acct-2025-2026-s1-a-q038",
       "acct-2025-2026-s1-a-q041",
       "acct-2023-2024-s2-a-q009",
-      "acct-2023-2024-s2-a-q011"
+      "acct-2023-2024-s2-a-q011",
+      "acct-mock-a-q023",
+      "acct-mock-a-q025",
+      "acct-mock-a-q029",
+      "acct-mock-a-q039",
+      "acct-mock-b-q006",
+      "acct-mock-b-q025",
+      "acct-mock-b-q039",
+      "acct-mock-c-q007",
+      "acct-mock-c-q009",
+      "acct-mock-c-q023",
+      "acct-mock-c-q030",
+      "acct-mock-c-q033",
+      "acct-mock-c-q038",
+      "acct-mock-d-q027",
+      "acct-mock-d-q029",
+      "acct-mock-d-q034",
+      "acct-mock-d-q044"
     ]
   },
   {
@@ -37,7 +72,9 @@ window.accountingCards = [
       "acct-2025-2026-s1-a-q026",
       "acct-2025-2026-s1-a-q036",
       "acct-2023-2024-s2-a-q008",
-      "acct-2023-2024-s2-a-q013"
+      "acct-2023-2024-s2-a-q013",
+      "acct-mock-b-q012",
+      "acct-mock-d-q043"
     ]
   },
   {
@@ -55,7 +92,25 @@ window.accountingCards = [
       "acct-2023-2024-s2-a-q040-07",
       "acct-2023-2024-s2-a-q040-08",
       "acct-2023-2024-s2-a-q040-09",
-      "acct-2023-2024-s2-a-q023"
+      "acct-2023-2024-s2-a-q023",
+      "acct-mock-a-q027",
+      "acct-mock-a-q031",
+      "acct-mock-a-q037",
+      "acct-mock-a-q042",
+      "acct-mock-b-q031",
+      "acct-mock-b-q041",
+      "acct-mock-b-q042",
+      "acct-mock-c-q017",
+      "acct-mock-c-q019",
+      "acct-mock-c-q052",
+      "acct-mock-c-q053",
+      "acct-mock-c-q054",
+      "acct-mock-d-q014",
+      "acct-mock-d-q020",
+      "acct-mock-d-q032",
+      "acct-mock-d-q036",
+      "acct-mock-d-q041",
+      "acct-mock-d-q047"
     ]
   },
   {
@@ -66,7 +121,20 @@ window.accountingCards = [
     "note": "先想企业是欠对方货款，还是已付出款项、等待对方履约。这里辨认的是账户类别。",
     "questions": [
       "acct-2025-2026-s1-a-q028",
-      "acct-2023-2024-s2-a-q040-02"
+      "acct-2023-2024-s2-a-q040-02",
+      "acct-mock-a-q047",
+      "acct-mock-a-q048",
+      "acct-mock-a-q052",
+      "acct-mock-b-q040",
+      "acct-mock-b-q049",
+      "acct-mock-c-q040",
+      "acct-mock-c-q042",
+      "acct-mock-c-q047",
+      "acct-mock-c-q050",
+      "acct-mock-d-q048",
+      "acct-mock-d-q052",
+      "acct-mock-d-q053",
+      "acct-mock-d-q057"
     ]
   },
   {
@@ -77,7 +145,17 @@ window.accountingCards = [
     "note": "只有采用重量作为分配依据时使用这个方法。",
     "source": "余伦芳《会计学》第1版，印刷第62页例3-17",
     "questions": [
-      "acct-2025-2026-s1-a-q038"
+      "acct-2025-2026-s1-a-q038",
+      "acct-mock-a-q044",
+      "acct-mock-a-q046",
+      "acct-mock-c-q020",
+      "acct-mock-c-q043",
+      "acct-mock-c-q048",
+      "acct-mock-c-q051",
+      "acct-mock-c-q057",
+      "acct-mock-d-q007",
+      "acct-mock-d-q049",
+      "acct-mock-d-q051"
     ]
   },
   {
@@ -90,7 +168,17 @@ window.accountingCards = [
     "questions": [
       "acct-2025-2026-s1-a-q038",
       "acct-2025-2026-s1-a-q045",
-      "acct-2023-2024-s2-a-q040-04"
+      "acct-2023-2024-s2-a-q040-04",
+      "acct-mock-a-q044",
+      "acct-mock-a-q046",
+      "acct-mock-c-q020",
+      "acct-mock-c-q043",
+      "acct-mock-c-q048",
+      "acct-mock-c-q051",
+      "acct-mock-c-q057",
+      "acct-mock-d-q007",
+      "acct-mock-d-q049",
+      "acct-mock-d-q051"
     ]
   },
   {
@@ -102,7 +190,25 @@ window.accountingCards = [
     "source": "余伦芳《会计学》第1版，印刷第7页例1-1",
     "questions": [
       "acct-2025-2026-s1-a-q037",
-      "acct-2023-2024-s2-a-q036"
+      "acct-2023-2024-s2-a-q036",
+      "acct-mock-a-q001",
+      "acct-mock-a-q009",
+      "acct-mock-a-q016",
+      "acct-mock-a-q028",
+      "acct-mock-a-q038",
+      "acct-mock-b-q001",
+      "acct-mock-b-q021",
+      "acct-mock-b-q035",
+      "acct-mock-b-q036",
+      "acct-mock-c-q005",
+      "acct-mock-c-q011",
+      "acct-mock-c-q012",
+      "acct-mock-c-q014",
+      "acct-mock-c-q032",
+      "acct-mock-c-q037",
+      "acct-mock-d-q009",
+      "acct-mock-d-q018",
+      "acct-mock-d-q033"
     ]
   },
   {
@@ -118,7 +224,19 @@ window.accountingCards = [
       "acct-2025-2026-s1-a-q032",
       "acct-2025-2026-s1-a-q039",
       "acct-2023-2024-s2-a-q018",
-      "acct-2023-2024-s2-a-q037"
+      "acct-2023-2024-s2-a-q037",
+      "acct-mock-a-q012",
+      "acct-mock-a-q036",
+      "acct-mock-a-q050",
+      "acct-mock-b-q037",
+      "acct-mock-c-q025",
+      "acct-mock-c-q045",
+      "acct-mock-c-q060",
+      "acct-mock-c-q062",
+      "acct-mock-d-q012",
+      "acct-mock-d-q038",
+      "acct-mock-d-q042",
+      "acct-mock-d-q055"
     ]
   },
   {
@@ -130,7 +248,20 @@ window.accountingCards = [
     "source": "余伦芳《会计学》第1版，印刷第63页例3-20至3-21 · A卷第48题",
     "questions": [
       "acct-2025-2026-s1-a-q048",
-      "acct-2023-2024-s2-a-q040-03"
+      "acct-2023-2024-s2-a-q040-03",
+      "acct-mock-a-q047",
+      "acct-mock-a-q048",
+      "acct-mock-a-q052",
+      "acct-mock-b-q040",
+      "acct-mock-b-q049",
+      "acct-mock-c-q040",
+      "acct-mock-c-q042",
+      "acct-mock-c-q047",
+      "acct-mock-c-q050",
+      "acct-mock-d-q048",
+      "acct-mock-d-q052",
+      "acct-mock-d-q053",
+      "acct-mock-d-q057"
     ]
   },
   {
@@ -145,7 +276,10 @@ window.accountingCards = [
       "acct-2025-2026-s1-a-q042",
       "acct-2025-2026-s1-a-q052",
       "acct-2023-2024-s2-a-q040-10",
-      "acct-2023-2024-s2-a-q012"
+      "acct-2023-2024-s2-a-q012",
+      "acct-mock-a-q013",
+      "acct-mock-a-q043",
+      "acct-mock-d-q015"
     ]
   },
   {
@@ -158,7 +292,21 @@ window.accountingCards = [
     "questions": [
       "acct-2025-2026-s1-a-q025",
       "acct-2025-2026-s1-a-q027",
-      "acct-2023-2024-s2-a-q025"
+      "acct-2023-2024-s2-a-q025",
+      "acct-mock-a-q008",
+      "acct-mock-a-q024",
+      "acct-mock-a-q041",
+      "acct-mock-b-q008",
+      "acct-mock-b-q020",
+      "acct-mock-b-q044",
+      "acct-mock-c-q039",
+      "acct-mock-c-q046",
+      "acct-mock-c-q049",
+      "acct-mock-d-q008",
+      "acct-mock-d-q013",
+      "acct-mock-d-q028",
+      "acct-mock-d-q046",
+      "acct-mock-d-q058"
     ]
   },
   {
@@ -177,7 +325,21 @@ window.accountingCards = [
       "acct-2023-2024-s2-a-q040-13",
       "acct-2023-2024-s2-a-q040-14",
       "acct-2023-2024-s2-a-q040-15",
-      "acct-2023-2024-s2-a-q010"
+      "acct-2023-2024-s2-a-q010",
+      "acct-mock-a-q005",
+      "acct-mock-a-q006",
+      "acct-mock-a-q022",
+      "acct-mock-a-q053",
+      "acct-mock-b-q047",
+      "acct-mock-c-q018",
+      "acct-mock-c-q058",
+      "acct-mock-c-q059",
+      "acct-mock-c-q061",
+      "acct-mock-d-q005",
+      "acct-mock-d-q006",
+      "acct-mock-d-q026",
+      "acct-mock-d-q054",
+      "acct-mock-d-q060"
     ]
   },
   {
@@ -188,7 +350,20 @@ window.accountingCards = [
     "note": "逐户看余额方向，再分别加总。此卡沿用原题的项目与列报口径。",
     "questions": [
       "acct-2025-2026-s1-a-q040",
-      "acct-2023-2024-s2-a-q039"
+      "acct-2023-2024-s2-a-q039",
+      "acct-mock-a-q047",
+      "acct-mock-a-q048",
+      "acct-mock-a-q052",
+      "acct-mock-b-q040",
+      "acct-mock-b-q049",
+      "acct-mock-c-q040",
+      "acct-mock-c-q042",
+      "acct-mock-c-q047",
+      "acct-mock-c-q050",
+      "acct-mock-d-q048",
+      "acct-mock-d-q052",
+      "acct-mock-d-q053",
+      "acct-mock-d-q057"
     ]
   },
   {
@@ -199,7 +374,12 @@ window.accountingCards = [
     "note": "先辨认收到的资产，再看题设指定计入注册资本的金额。",
     "questions": [
       "acct-2025-2026-s1-a-q043",
-      "acct-2023-2024-s2-a-q040-01"
+      "acct-2023-2024-s2-a-q040-01",
+      "acct-mock-a-q040",
+      "acct-mock-b-q050",
+      "acct-mock-c-q029",
+      "acct-mock-d-q024",
+      "acct-mock-d-q045"
     ]
   },
   {
@@ -211,7 +391,13 @@ window.accountingCards = [
     "questions": [
       "acct-2025-2026-s1-a-q044",
       "acct-2025-2026-s1-a-q053",
-      "acct-2023-2024-s2-a-q040-11"
+      "acct-2023-2024-s2-a-q040-11",
+      "acct-mock-a-q033",
+      "acct-mock-a-q049",
+      "acct-mock-b-q046",
+      "acct-mock-c-q055",
+      "acct-mock-c-q056",
+      "acct-mock-d-q059"
     ]
   },
   {
@@ -227,7 +413,10 @@ window.accountingCards = [
       "acct-2025-2026-s1-a-q047",
       "acct-2023-2024-s2-a-q040-05",
       "acct-2023-2024-s2-a-q040-04",
-      "acct-2023-2024-s2-a-q040-06"
+      "acct-2023-2024-s2-a-q040-06",
+      "acct-mock-a-q045",
+      "acct-mock-b-q045",
+      "acct-mock-d-q050"
     ]
   },
   {
@@ -237,7 +426,25 @@ window.accountingCards = [
     "back": "划定会计核算的空间范围。",
     "note": "先回答本套账记录谁的经济业务。",
     "questions": [
-      "acct-2025-2026-s1-a-q003"
+      "acct-2025-2026-s1-a-q003",
+      "acct-mock-a-q001",
+      "acct-mock-a-q009",
+      "acct-mock-a-q016",
+      "acct-mock-a-q028",
+      "acct-mock-a-q038",
+      "acct-mock-b-q001",
+      "acct-mock-b-q021",
+      "acct-mock-b-q035",
+      "acct-mock-b-q036",
+      "acct-mock-c-q005",
+      "acct-mock-c-q011",
+      "acct-mock-c-q012",
+      "acct-mock-c-q014",
+      "acct-mock-c-q032",
+      "acct-mock-c-q037",
+      "acct-mock-d-q009",
+      "acct-mock-d-q018",
+      "acct-mock-d-q033"
     ]
   },
   {
@@ -247,7 +454,12 @@ window.accountingCards = [
     "back": "实质重于形式。",
     "note": "按题干给定的融资实质判断。",
     "questions": [
-      "acct-2025-2026-s1-a-q004"
+      "acct-2025-2026-s1-a-q004",
+      "acct-mock-a-q003",
+      "acct-mock-b-q002",
+      "acct-mock-b-q009",
+      "acct-mock-c-q004",
+      "acct-mock-d-q002"
     ]
   },
   {
@@ -257,7 +469,8 @@ window.accountingCards = [
     "back": "现时义务。",
     "note": "本题还强调由过去的交易或事项形成，预期导致经济利益流出。",
     "questions": [
-      "acct-2025-2026-s1-a-q005"
+      "acct-2025-2026-s1-a-q005",
+      "acct-mock-b-q027"
     ]
   },
   {
@@ -268,7 +481,8 @@ window.accountingCards = [
     "note": "公允价值、重置成本和可变现净值都是本卷列出的计量属性。",
     "questions": [
       "acct-2025-2026-s1-a-q006",
-      "acct-2025-2026-s1-a-q029"
+      "acct-2025-2026-s1-a-q029",
+      "acct-mock-c-q003"
     ]
   },
   {
@@ -278,7 +492,9 @@ window.accountingCards = [
     "back": "还借款减少负债，收回应收款是在两项资产之间转换。",
     "note": "预付购货款也属于资产内部变动。",
     "questions": [
-      "acct-2025-2026-s1-a-q014"
+      "acct-2025-2026-s1-a-q014",
+      "acct-mock-b-q012",
+      "acct-mock-d-q043"
     ]
   },
   {
@@ -289,7 +505,21 @@ window.accountingCards = [
     "note": "未分配利润在“利润分配”下设明细账户。",
     "questions": [
       "acct-2025-2026-s1-a-q009",
-      "acct-2025-2026-s1-a-q033"
+      "acct-2025-2026-s1-a-q033",
+      "acct-mock-a-q005",
+      "acct-mock-a-q006",
+      "acct-mock-a-q022",
+      "acct-mock-a-q053",
+      "acct-mock-b-q047",
+      "acct-mock-c-q018",
+      "acct-mock-c-q058",
+      "acct-mock-c-q059",
+      "acct-mock-c-q061",
+      "acct-mock-d-q005",
+      "acct-mock-d-q006",
+      "acct-mock-d-q026",
+      "acct-mock-d-q054",
+      "acct-mock-d-q060"
     ]
   },
   {
@@ -300,7 +530,21 @@ window.accountingCards = [
     "note": "本卷把资产负债表归为对外、静态、反映财务状况的报表。",
     "questions": [
       "acct-2025-2026-s1-a-q022",
-      "acct-2025-2026-s1-a-q031"
+      "acct-2025-2026-s1-a-q031",
+      "acct-mock-a-q014",
+      "acct-mock-a-q030",
+      "acct-mock-a-q032",
+      "acct-mock-b-q010",
+      "acct-mock-b-q011",
+      "acct-mock-b-q017",
+      "acct-mock-b-q029",
+      "acct-mock-b-q033",
+      "acct-mock-b-q038",
+      "acct-mock-c-q016",
+      "acct-mock-c-q027",
+      "acct-mock-d-q016",
+      "acct-mock-d-q035",
+      "acct-mock-d-q037"
     ]
   },
   {
@@ -311,7 +555,21 @@ window.accountingCards = [
     "note": "第17题只给两项余额，按原题条件作差。",
     "questions": [
       "acct-2025-2026-s1-a-q016",
-      "acct-2025-2026-s1-a-q017"
+      "acct-2025-2026-s1-a-q017",
+      "acct-mock-a-q014",
+      "acct-mock-a-q030",
+      "acct-mock-a-q032",
+      "acct-mock-b-q010",
+      "acct-mock-b-q011",
+      "acct-mock-b-q017",
+      "acct-mock-b-q029",
+      "acct-mock-b-q033",
+      "acct-mock-b-q038",
+      "acct-mock-c-q016",
+      "acct-mock-c-q027",
+      "acct-mock-d-q016",
+      "acct-mock-d-q035",
+      "acct-mock-d-q037"
     ]
   },
   {
@@ -321,7 +579,21 @@ window.accountingCards = [
     "back": "负债总额÷资产总额。用于了解资产中有多少由负债融资，本卷将其归为偿债能力指标。",
     "note": "净利润率、净资产收益率主要反映盈利能力。",
     "questions": [
-      "acct-2025-2026-s1-a-q020"
+      "acct-2025-2026-s1-a-q020",
+      "acct-mock-a-q014",
+      "acct-mock-a-q030",
+      "acct-mock-a-q032",
+      "acct-mock-b-q010",
+      "acct-mock-b-q011",
+      "acct-mock-b-q017",
+      "acct-mock-b-q029",
+      "acct-mock-b-q033",
+      "acct-mock-b-q038",
+      "acct-mock-c-q016",
+      "acct-mock-c-q027",
+      "acct-mock-d-q016",
+      "acct-mock-d-q035",
+      "acct-mock-d-q037"
     ]
   },
   {
@@ -355,7 +627,19 @@ window.accountingCards = [
     "note": "结合题设企业的日常经营活动判断。",
     "questions": [
       "acct-2025-2026-s1-a-q015",
-      "acct-2025-2026-s1-a-q039"
+      "acct-2025-2026-s1-a-q039",
+      "acct-mock-a-q012",
+      "acct-mock-a-q036",
+      "acct-mock-a-q050",
+      "acct-mock-b-q037",
+      "acct-mock-c-q025",
+      "acct-mock-c-q045",
+      "acct-mock-c-q060",
+      "acct-mock-c-q062",
+      "acct-mock-d-q012",
+      "acct-mock-d-q038",
+      "acct-mock-d-q042",
+      "acct-mock-d-q055"
     ]
   },
   {
@@ -376,7 +660,10 @@ window.accountingCards = [
     "note": "两道原题都给了设备价款和进项税额，先根据各题条件核算借方，再辨认付款状态。",
     "questions": [
       "acct-2025-2026-s1-a-q046",
-      "acct-2023-2024-s2-a-q040-05"
+      "acct-2023-2024-s2-a-q040-05",
+      "acct-mock-a-q045",
+      "acct-mock-b-q045",
+      "acct-mock-d-q050"
     ]
   }
 ];
